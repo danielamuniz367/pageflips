@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "project": {
+    "initializedAt": "2026-06-30T18:46:10.193Z",
+    "merchantDisplayName": "Daniela Muniz",
+    "merchantId": "acct_1To6MnIOJhx89mBc",
+    "projectId": "project_61UxUd0dnVHf5Cx7616UxUKAP7SQVsvKISadV6K7EK2C",
+    "projectName": "pageflips"
+  },
+  "providers": {
+    "openrouter": {
+      "accountRequestId": "facctrq_61UxUgRNpYRu3mdM316UxUKAP7SQVsvKISadV6K7ERYe",
+      "configuration": {},
+      "linkedAt": "2026-06-30T18:49:44.118Z",
+      "providerId": "prvdr_61URImmFACEuDHEx651IO",
+      "providerName": "OpenRouter",
+      "redirectUrl": null,
+      "requestedAt": "2026-06-30T18:49:44.118Z",
+      "status": "complete"
+    },
+    "supabase": {
+      "accountRequestId": "facctrq_61UxUfYytq65cyuOw16UxUKAP7SQVsvKISadV6K7E7dQ",
+      "configuration": {},
+      "linkedAt": "2026-06-30T18:49:01.830Z",
+      "providerId": "prvdr_61UIXYHdsyF69pZbG52n2",
+      "providerName": "Supabase",
+      "redirectUrl": null,
+      "requestedAt": "2026-06-30T18:49:01.830Z",
+      "status": "complete"
+    },
+    "vercel": {
+      "accountRequestId": "facctrq_61UxUga2TLGGHdW4616UxUKAP7SQVsvKISadV6K7EWe0",
+      "configuration": {},
+      "linkedAt": "2026-06-30T18:49:57.124Z",
+      "providerId": "prvdr_61ULUAr4zlQgZkvXY5LsG",
+      "providerName": "Vercel",
+      "redirectUrl": null,
+      "requestedAt": "2026-06-30T18:49:57.124Z",
+      "status": "complete"
+    }
+  },
+  "resources": {
+    "openrouter-api": {
+      "configuration": {},
+      "createdAt": "2026-06-30T18:49:47.004Z",
+      "lastRevealedAt": "2026-06-30T18:49:47.405Z",
+      "lastStatus": "complete",
+      "name": "openrouter-api",
+      "providerId": "prvdr_61URImmFACEuDHEx651IO",
+      "providerName": "OpenRouter",
+      "resourceId": "fres_61UxUgSE78b0bJUTV16UxUKAP7SQVsvKISadV6K7E1rk",
+      "serviceId": "api"
+    },
+    "supabase-project": {
+      "configuration": {
+        "name": "pageflips"
+      },
+      "createdAt": "2026-06-30T18:49:36.990Z",
+      "lastRevealedAt": "2026-06-30T18:49:37.275Z",
+      "lastStatus": "complete",
+      "name": "supabase-project",
+      "providerId": "prvdr_61UIXYHdsyF69pZbG52n2",
+      "providerName": "Supabase",
+      "resourceId": "fres_61UxUfmZFb1nGuh9r16UxUKAP7SQVsvKISadV6K7EGeO",
+      "serviceId": "project"
+    },
+    "vercel-project": {
+      "configuration": {
+        "name": "pageflips"
+      },
+      "createdAt": "2026-06-30T18:49:59.068Z",
+      "lastRevealedAt": "2026-06-30T18:49:59.396Z",
+      "lastStatus": "complete",
+      "name": "vercel-project",
+      "providerId": "prvdr_61ULUAr4zlQgZkvXY5LsG",
+      "providerName": "Vercel",
+      "resourceId": "fres_61UxUgfHkxfltThNv16UxUKAP7SQVsvKISadV6K7EWBs",
+      "serviceId": "project"
+    }
+  }
+}
